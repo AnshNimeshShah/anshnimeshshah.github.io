@@ -10,7 +10,8 @@ import {
   Wrench, 
   Lightbulb, 
   FileCheck,
-  TrendingUp
+  TrendingUp,
+  Download
 } from 'lucide-react';
 import { ProjectDetail } from '../data/projectsData';
 
@@ -108,6 +109,33 @@ export default function ProjectDetailModal({ project, isOpen, onClose }: Project
                     </span>
                   ))}
                 </div>
+
+                {/* Direct Action Buttons */}
+                {(project.liveUrl || project.downloadUrl) && (
+                  <div className="flex flex-wrap items-center gap-2.5 pt-2">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-stone-900 text-white hover:bg-amber-800 text-xs font-mono font-bold tracking-wider transition-colors"
+                      >
+                        <ExternalLink size={13} />
+                        OPEN LIVE DEMO
+                      </a>
+                    )}
+                    {project.downloadUrl && (
+                      <a
+                        href={project.downloadUrl}
+                        download={project.downloadFileName || true}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-amber-800 text-white hover:bg-amber-900 text-xs font-mono font-bold tracking-wider transition-colors shadow-sm"
+                      >
+                        <Download size={13} />
+                        DOWNLOAD {project.fileType === 'xlsx' ? 'EXCEL WORKBOOK (.XLSX)' : 'REPORT (.PDF)'}
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Key Indicators Bar if available */}
@@ -123,6 +151,72 @@ export default function ProjectDetailModal({ project, isOpen, onClose }: Project
                       </span>
                     </div>
                   ))}
+                </div>
+              )}
+
+              {/* Visual Finding Feature Box for Portfolio Construction & Risk Analysis */}
+              {project.id === 'portfolio-construction-risk' && (
+                <div className="bg-[#faf9f6] border border-amber-800/30 p-5 space-y-4">
+                  <div className="flex items-center justify-between border-b border-stone-200 pb-2.5">
+                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-900">
+                      KEY QUANTITATIVE FINDING • VARIANCE DECOMPOSITION
+                    </span>
+                    <span className="px-2 py-0.5 bg-amber-100 text-amber-900 font-mono text-[9px] font-bold uppercase">
+                      60 / 30 / 10 ALLOCATION
+                    </span>
+                  </div>
+
+                  {/* Visual Comparison: Weight vs Variance */}
+                  <div className="p-4 bg-white border border-stone-200 grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+                    <div className="space-y-1">
+                      <span className="text-[9px] font-mono text-stone-400 font-bold uppercase tracking-wider">
+                        EQUITY PORTFOLIO WEIGHT
+                      </span>
+                      <div className="text-3xl font-serif font-bold text-stone-900">
+                        60.0%
+                      </div>
+                      <p className="text-[11px] font-serif text-stone-500">
+                        Nominal capital allocation to equity
+                      </p>
+                    </div>
+
+                    <div className="sm:border-l sm:border-stone-200 sm:pl-4 space-y-1">
+                      <span className="text-[9px] font-mono text-amber-800 font-bold uppercase tracking-wider">
+                        PORTFOLIO VARIANCE CONTRIBUTION
+                      </span>
+                      <div className="text-3xl font-serif font-bold text-amber-900">
+                        94.28%
+                      </div>
+                      <p className="text-[11px] font-serif text-amber-800 font-semibold">
+                        Disproportionate driver of total portfolio risk
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Correlation Sensitivity Summary */}
+                  <div className="space-y-2 pt-1">
+                    <span className="text-[9px] font-mono text-stone-500 font-bold uppercase tracking-wider block">
+                      50/50 Equity-Bond Correlation Sensitivity Test:
+                    </span>
+                    <div className="grid grid-cols-3 gap-2 text-center">
+                      <div className="bg-white border border-stone-200 p-2">
+                        <span className="text-[9px] font-mono text-stone-400 block font-bold">Corr = +1.0</span>
+                        <span className="text-xs font-serif font-bold text-stone-900">~11.5% SD</span>
+                      </div>
+                      <div className="bg-white border border-stone-200 p-2">
+                        <span className="text-[9px] font-mono text-stone-400 block font-bold">Corr = 0.0</span>
+                        <span className="text-xs font-serif font-bold text-stone-900">~9.3% SD</span>
+                      </div>
+                      <div className="bg-white border border-stone-200 p-2">
+                        <span className="text-[9px] font-mono text-amber-800 block font-bold">Corr = -1.0</span>
+                        <span className="text-xs font-serif font-bold text-amber-900">~6.5% SD</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p className="text-[10px] font-mono text-stone-500 italic pt-1 border-t border-stone-200">
+                    Disclaimer: All return, risk and correlation inputs are illustrative assumptions, not real market data.
+                  </p>
                 </div>
               )}
 
@@ -199,61 +293,69 @@ export default function ProjectDetailModal({ project, isOpen, onClose }: Project
                   </div>
                 </div>
 
-                {/* 5. Evidence / Files / Links */}
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center gap-2">
-                    <div className="w-5 h-5 bg-stone-100 border border-stone-200 flex items-center justify-center text-stone-800 shrink-0">
-                      <FileCheck size={11} />
+                {/* 5. Evidence & Downloadable Assets */}
+                {Boolean(project.liveUrl || project.downloadUrl || project.evidenceFilesLinks?.some(ef => ef.url)) && (
+                  <div className="space-y-2 pt-2">
+                    <div className="flex items-center gap-2">
+                      <div className="w-5 h-5 bg-stone-100 border border-stone-200 flex items-center justify-center text-stone-800 shrink-0">
+                        <FileCheck size={11} />
+                      </div>
+                      <h3 className="text-xs font-mono font-bold text-stone-900 uppercase tracking-wider">
+                        5. Evidence & Downloadable Assets
+                      </h3>
                     </div>
-                    <h3 className="text-xs font-mono font-bold text-stone-900 uppercase tracking-wider">
-                      5. Evidence, Files & Links
-                    </h3>
-                  </div>
 
-                  <div className="pl-7 flex flex-wrap gap-2.5 pt-1">
-                    {project.liveUrl && (
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-4 py-2 bg-stone-900 text-white hover:bg-amber-800 text-xs font-mono font-bold tracking-wider transition-colors"
-                      >
-                        <ExternalLink size={13} />
-                        OPEN LIVE DEMO
-                      </a>
-                    )}
-
-                    {project.evidenceFilesLinks.map((ef, idx) => {
-                      if (ef.type === 'live' && project.liveUrl) {
-                        return null; // Already rendered primary live button
-                      }
-                      if (ef.url) {
-                        return (
-                          <a
-                            key={idx}
-                            href={ef.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-3.5 py-2 bg-stone-50 border border-stone-200 hover:border-stone-400 text-stone-700 hover:text-stone-900 text-xs font-mono font-semibold transition-colors"
-                          >
-                            <FileText size={13} className="text-amber-800" />
-                            <span>{ef.label}</span>
-                            <ExternalLink size={11} className="text-stone-400" />
-                          </a>
-                        );
-                      }
-                      return (
-                        <div
-                          key={idx}
-                          className="inline-flex items-center gap-2 px-3.5 py-2 bg-stone-50 border border-stone-200 text-stone-700 text-xs font-mono font-semibold"
+                    <div className="pl-7 flex flex-wrap gap-2.5 pt-1">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 bg-stone-900 text-white hover:bg-amber-800 text-xs font-mono font-bold tracking-wider transition-colors"
                         >
-                          <FileText size={13} className="text-stone-400" />
-                          <span>{ef.label}</span>
-                        </div>
-                      );
-                    })}
+                          <ExternalLink size={13} />
+                          OPEN LIVE DEMO
+                        </a>
+                      )}
+
+                      {project.downloadUrl && (
+                        <a
+                          href={project.downloadUrl}
+                          download={project.downloadFileName || true}
+                          className="inline-flex items-center gap-2 px-4 py-2 bg-amber-800 hover:bg-amber-900 text-white text-xs font-mono font-bold tracking-wider transition-colors shadow-sm"
+                        >
+                          <Download size={13} />
+                          <span>DOWNLOAD {project.fileType === 'xlsx' ? 'EXCEL MODEL (.XLSX)' : 'RESEARCH REPORT (.PDF)'}</span>
+                        </a>
+                      )}
+
+                      {project.evidenceFilesLinks?.map((ef, idx) => {
+                        if (ef.type === 'live' && project.liveUrl) {
+                          return null;
+                        }
+                        if (ef.url && ef.url === project.downloadUrl) {
+                          return null;
+                        }
+                        if (ef.url) {
+                          return (
+                            <a
+                              key={idx}
+                              href={ef.url}
+                              download={ef.filename || true}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 px-3.5 py-2 bg-stone-50 border border-stone-200 hover:border-stone-400 text-stone-700 hover:text-stone-900 text-xs font-mono font-semibold transition-colors"
+                            >
+                              <Download size={13} className="text-amber-800" />
+                              <span>{ef.label}</span>
+                            </a>
+                          );
+                        }
+                        return null;
+                      })}
+                    </div>
                   </div>
-                </div>
+                )}
 
               </div>
 

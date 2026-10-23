@@ -38,12 +38,22 @@ export default function Layout() {
           <div className="text-stone-500 text-xs font-mono tracking-wider uppercase">
             © {new Date().getFullYear()} ANSH NIMESH SHAH • PORTFOLIO
           </div>
-          <div className="flex space-x-8">
+          <div className="flex space-x-8 items-center">
+            <a
+              href="/Ansh Nimesh Shah CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              download="Ansh Nimesh Shah CV.pdf"
+              className="text-stone-500 hover:text-amber-800 transition-colors font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-1.5"
+            >
+              DOWNLOAD CV
+            </a>
+            <span className="text-stone-300">•</span>
             <a
               href="https://www.linkedin.com/in/ansh-shah1/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-stone-400 hover:text-amber-800 transition-colors font-mono text-xs font-bold tracking-wider uppercase"
+              className="text-stone-500 hover:text-amber-800 transition-colors font-mono text-xs font-bold tracking-wider uppercase"
             >
               LinkedIn
             </a>

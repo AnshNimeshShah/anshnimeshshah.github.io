@@ -40,7 +40,7 @@ export default function Resume() {
             download="Ansh Nimesh Shah CV.pdf"
             className="flex items-center gap-2 px-5 py-2.5 bg-white border border-stone-300 text-stone-800 hover:bg-stone-50 transition-all font-mono text-[11px] font-bold tracking-wider"
           >
-            <Download size={12} /> VIEW CV (PDF)
+            <Download size={12} /> DOWNLOAD CV (PDF)
           </a>
           <button 
             onClick={handlePrint} 
@@ -93,7 +93,7 @@ export default function Resume() {
           <section className="mb-6">
             <h2 className="text-xs font-mono font-bold text-stone-900 uppercase tracking-widest border-b border-stone-300 pb-1 mb-3">Professional Summary</h2>
             <p className="text-xs text-stone-700 font-serif leading-relaxed leading-6">
-              I am a second-year B.Com (Honours) in Strategic Finance student pursuing internship opportunities in Equity Research, Investment Banking, and Corporate Finance. Built an integrated three-statement DCF valuation model and a DuPont-based financial statement analysis, translating raw financials into actionable investment recommendations. Proficient in Excel-based financial modelling, ratio analysis, and portfolio benchmarking against the NIFTY 50 — most recently applied through Meredian, a self-built equity research platform.
+              B.Com (Honours) in Strategic Finance student at Jain (Deemed-to-be University), Bengaluru, with strong foundations in financial modelling, equity research, valuation, and financial statement analysis. Skilled in building integrated three-statement DCF models, DuPont decomposition, and peer benchmarking models using Advanced Excel. Creator of Meredian, an AI-assisted fundamental equity research and valuation workspace. Seeking placement and internship opportunities in Equity Research, Investment Banking, Corporate Finance, and Financial Analysis.
             </p>
           </section>
 
@@ -106,12 +106,12 @@ export default function Resume() {
                 <p className="text-xs text-stone-600 font-serif italic">Bachelor of Commerce (Honours) – Strategic Finance</p>
               </div>
               <div className="text-right font-mono text-xs">
-                <p className="font-bold text-stone-900">2025 – PRESENT</p>
+                <p className="font-bold text-stone-900">2023 – PRESENT</p>
               </div>
             </div>
             <div className="mt-1">
               <span className="text-[10px] font-mono font-bold text-stone-400 uppercase tracking-wider block">RELEVANT DISCIPLINES:</span>
-              <p className="text-xs text-stone-700 font-serif leading-relaxed">Corporate Finance, Financial Accounting, Business Economics, Investment Analysis</p>
+              <p className="text-xs text-stone-700 font-serif leading-relaxed">Financial Accounting, Corporate Finance, Financial Modelling, Valuation, Equity Research, Portfolio Management, Business Economics, Financial Statement Analysis</p>
             </div>
           </section>
 
@@ -160,10 +160,13 @@ export default function Resume() {
             <h2 className="text-xs font-mono font-bold text-stone-900 uppercase tracking-widest border-b border-stone-300 pb-1 mb-3">Skills & Competencies</h2>
             <div className="space-y-1.5 font-serif text-xs text-stone-700">
               <p>
-                <strong className="font-sans text-stone-900 text-xs">Financial:</strong> Financial Modelling, Three-Statement Modelling, DCF Valuation, Scenario & Sensitivity Analysis, Financial Statement Analysis, Ratio Analysis, Equity Research, Investment Analysis, Forecasting, Risk Assessment.
+                <strong className="font-sans text-stone-900 text-xs">Financial & Analytical:</strong> Financial Modelling, Three-Statement DCF Valuation, Financial Statement Analysis, Ratio Analysis, DuPont Decomposition, Scenario & Sensitivity Analysis, Peer Benchmarking, CAPM / WACC.
               </p>
               <p>
-                <strong className="font-sans text-stone-900 text-xs">Technical:</strong> Microsoft Excel (Sensitivity Analysis, Data Visualization), Basic Python.
+                <strong className="font-sans text-stone-900 text-xs">Tools & Technologies:</strong> Microsoft Excel (Financial Schedules, Advanced Formulas, Data Tables), Microsoft PowerPoint, Financial Data Visualization.
+              </p>
+              <p>
+                <strong className="font-sans text-stone-900 text-xs">Core Strengths:</strong> Equity Research, Investment Analysis, Valuation Mechanics, Strategic Financial Planning.
               </p>
             </div>
           </section>
@@ -175,14 +178,14 @@ export default function Resume() {
               <h3 className="text-xs font-serif font-bold text-stone-900">Business Development Team Member, SAMARTHYA 2026 – Placement Forum (SCAPS)</h3>
               <p className="text-[10px] font-mono text-stone-500 font-bold uppercase mt-0.5 mb-1.5">2025 – PRESENT</p>
               <ul className="list-disc list-outside ml-4 text-xs text-stone-700 font-serif space-y-1 mt-1 leading-relaxed">
-                <li>Conducted outreach to 100+ companies while supporting internship and placement initiatives at Jain University.</li>
-                <li>Supported on-spot registration and floor coordination throughout the event.</li>
+                <li>Sourced corporate leads and coordinated on-site operations for the university placement forum with 60+ organizations and ~1,000 student participants.</li>
+                <li>Assisted with employer engagement, on-site registrations, interview coordination, and operational logistics.</li>
               </ul>
             </div>
             <div>
               <h3 className="text-xs font-serif font-bold text-stone-900">2nd Runner-Up – Jain University Entrepreneurship Week</h3>
               <p className="text-xs text-stone-700 font-serif mt-1 leading-relaxed">
-                Recognized for entrepreneurial pitching and business strategy at the annual university-wide competition.
+                Awarded second runner-up distinction for business idea evaluation, financial feasibility analysis, and investment pitch presentation during the university-wide entrepreneurship competition.
               </p>
             </div>
           </section>
@@ -194,10 +197,10 @@ export default function Resume() {
               <li>Basics of Stock Market – Varsity by Zerodha</li>
               <li>Trading in Stocks and Currencies – Coursera</li>
               <li>McKinsey Forward Program – McKinsey & Company</li>
-              <li>Corporate Financial Statement Analysis (2023 course) – LinkedIn Learning</li>
-              <li>Financial Accounting Foundations – LinkedIn Learning</li>
-              <li>Reading Corporate Financial Statements – LinkedIn Learning</li>
-              <li>Guide to Understanding Financial Statements – LinkedIn Learning</li>
+              <li>Corporate Financial Statement Analysis (2023) – Professional Coursework</li>
+              <li>Financial Accounting Foundations – Foundational Series</li>
+              <li>Reading Corporate Financial Statements – Analytical Series</li>
+              <li>Guide to Understanding Financial Statements – Valuation Frameworks</li>
             </ul>
           </section>
         </div>

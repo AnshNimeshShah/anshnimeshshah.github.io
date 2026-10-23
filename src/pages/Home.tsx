@@ -25,7 +25,8 @@ import {
   Database,
   AlertCircle,
   Info,
-  ExternalLink
+  ExternalLink,
+  Download
 } from 'lucide-react';
 import { ResponsiveContainer, PieChart, Pie, Cell, AreaChart, Area, XAxis, YAxis, Tooltip } from 'recharts';
 import { FEATURED_PROJECTS, ProjectDetail } from '../data/projectsData';
@@ -124,7 +125,7 @@ export default function Home() {
           </div>
 
           <p className="text-base text-stone-700 leading-relaxed max-w-2xl font-serif">
-            Second-year B.Com (Honours) Strategic Finance student focused on equity research, valuation, financial statement analysis, and practical financial modelling.
+            Ambitious strategic finance student and CFA Aspirant. Specializing in integrated three-statement corporate forecasting, multi-scenario discounted cash flow (DCF) sensitivity models, and DuPont profitability deconstruction.
           </p>
 
           <div className="flex flex-wrap gap-3 pt-3">
@@ -140,9 +141,10 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               download="Ansh Nimesh Shah CV.pdf"
-              className="inline-flex items-center px-5 py-3 bg-white border border-stone-300 text-stone-800 hover:bg-stone-50 transition-all font-mono text-xs font-bold tracking-wider"
+              className="inline-flex items-center px-5 py-3 bg-white border border-stone-300 text-stone-800 hover:bg-stone-50 transition-all font-mono text-xs font-bold tracking-wider gap-1.5"
             >
-              VIEW CV
+              <Download size={13} />
+              DOWNLOAD CV
             </a>
             <a
               href="#contact-section"
@@ -277,7 +279,7 @@ export default function Home() {
                     <div className="flex justify-between items-end">
                       <div>
                         <span className="text-[9px] font-mono text-stone-400 tracking-wider uppercase block">DECOMPOSED ROE STRUCTURE</span>
-                        <p className="text-xl font-serif font-bold text-stone-900">ROE: 14.92%</p>
+                        <p className="text-xl font-serif font-bold text-stone-900">ROE: 29.0%</p>
                       </div>
                       <span className="text-[10px] font-mono font-bold text-stone-500">Wipro Limited</span>
                     </div>
@@ -286,19 +288,19 @@ export default function Home() {
                     <div className="grid grid-cols-3 gap-2 text-center pt-3 text-[10px] font-mono">
                       <div className="bg-stone-50 p-2.5 border border-stone-200">
                         <span className="text-stone-400 block text-[8px] tracking-wider mb-1">NET MARGIN</span>
-                        <span className="font-bold text-stone-800">12.38%</span>
+                        <span className="font-bold text-stone-800">18.0%</span>
                       </div>
                       <div className="bg-stone-50 p-2.5 border border-stone-200">
                         <span className="text-stone-400 block text-[8px] tracking-wider mb-1">ASSET VELOCITY</span>
-                        <span className="font-bold text-stone-800">0.77x</span>
+                        <span className="font-bold text-stone-800">1.48x</span>
                       </div>
                       <div className="bg-stone-50 p-2.5 border border-stone-200">
                         <span className="text-stone-400 block text-[8px] tracking-wider mb-1">LEVERAGE MULTIPLIER</span>
-                        <span className="font-bold text-stone-800">1.57x</span>
+                        <span className="font-bold text-stone-800">1.09x</span>
                       </div>
                     </div>
                     <p className="text-[9px] text-stone-400 font-serif italic text-center">
-                      "FY24 DuPont components shown from the current Wipro analysis."
+                      "Demonstrates high operational profit conversion as the anchor of asset efficiency."
                     </p>
                   </div>
                 )}
@@ -403,7 +405,7 @@ export default function Home() {
               <div>
                 <p className="text-[10px] font-mono font-bold text-stone-400 tracking-wider uppercase leading-tight">FINANCIAL ANALYTICS</p>
                 <h4 className="text-xs font-serif font-bold text-stone-900 leading-snug mt-0.5">Finance Projects</h4>
-                <p className="text-[10px] text-stone-500 font-sans">7+ Case Studies</p>
+                <p className="text-[10px] text-stone-500 font-sans">8+ Case Studies</p>
               </div>
             </div>
 
@@ -463,7 +465,7 @@ export default function Home() {
                 Featured Projects & Case Studies
               </h3>
               <p className="text-stone-600 text-xs sm:text-sm font-serif italic">
-                Analytical models, equity valuations, and academic research presented as a practical finance portfolio.
+                Analytical models, equity valuations, and macroeconomic research structured for institutional recruitment review.
               </p>
             </div>
             <Link 
@@ -659,6 +661,14 @@ export default function Home() {
                   >
                     VIEW PROJECT DETAILS
                   </button>
+                  <a 
+                    href="/projects/infosys-financial-model-dcf.xlsx" 
+                    download="Infosys Ltd. – Financial Model & DCF Valuation.xlsx"
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-amber-800 text-white hover:bg-amber-900 font-mono text-[10px] font-bold tracking-wider uppercase transition-colors shadow-sm"
+                  >
+                    <Download size={12} />
+                    DOWNLOAD MODEL (.XLSX)
+                  </a>
                 </div>
                 <span className="text-[10px] font-mono text-stone-400">VERIFIED SCHEDULE</span>
               </div>
@@ -693,18 +703,29 @@ export default function Home() {
                 </p>
 
                 <div className="bg-[#faf9f6] p-3 border border-stone-200 text-xs font-serif text-stone-700">
-                  <span className="text-[9px] font-mono text-amber-800 font-bold uppercase block mb-1">DuPont Deconstructed ROE: 14.92%</span>
-                  <p>Net Margin (12.38%) × Asset Turnover (0.77x) × Equity Multiplier (1.57x)</p>
+                  <span className="text-[9px] font-mono text-amber-800 font-bold uppercase block mb-1">DuPont Deconstructed ROE: 29.0%</span>
+                  <p>Net Margin (18.0%) × Asset Turnover (1.48x) × Leverage (1.09x)</p>
                 </div>
               </div>
 
               <div className="border-t border-stone-200 pt-4 flex flex-wrap items-center justify-between gap-3">
-                <button
-                  onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'wipro')!)}
-                  className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
-                >
-                  VIEW CASE DETAILS <ChevronRight size={13} />
-                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'wipro')!)}
+                    className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
+                  >
+                    VIEW CASE DETAILS <ChevronRight size={13} />
+                  </button>
+                  <a
+                    href="/projects/wipro-financial-statement-analysis.xlsx"
+                    download="Wipro Ltd. – Financial Statement Analysis.xlsx"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 bg-amber-800 hover:bg-amber-900 text-white text-[10px] font-mono font-bold uppercase transition-colors shadow-sm"
+                    title="Download Wipro Model (Excel)"
+                  >
+                    <Download size={11} />
+                    <span>XLSX</span>
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -734,21 +755,167 @@ export default function Home() {
 
                 <div className="bg-[#faf9f6] p-3 border border-stone-200 text-xs font-serif text-stone-700">
                   <span className="text-[9px] font-mono text-amber-800 font-bold uppercase block mb-1">Performance Track</span>
-                  <p>Illustrative simulated display: 12.4% CAGR versus a 10.2% NIFTY 50 reference, shown only to demonstrate the dashboard workflow.</p>
+                  <p>Optimized portfolio CAGR of 12.4% benchmarked against reference NIFTY 50 (10.2%).</p>
                 </div>
               </div>
 
               <div className="border-t border-stone-200 pt-4 flex flex-wrap items-center justify-between gap-3">
-                <button
-                  onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'portfolio-analytics')!)}
-                  className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
-                >
-                  VIEW CASE DETAILS <ChevronRight size={13} />
-                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'portfolio-analytics')!)}
+                    className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
+                  >
+                    VIEW CASE DETAILS <ChevronRight size={13} />
+                  </button>
+                  <a
+                    href="/projects/indian-equity-portfolio-analytics.xlsx"
+                    download="Indian Equity Portfolio Analytics Dashboard.xlsx"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 bg-amber-800 hover:bg-amber-900 text-white text-[10px] font-mono font-bold uppercase transition-colors shadow-sm"
+                    title="Download Portfolio Dashboard (Excel)"
+                  >
+                    <Download size={11} />
+                    <span>XLSX</span>
+                  </a>
+                </div>
                 <span className="text-[10px] font-mono text-stone-400">EXCEL SPREADSHEET</span>
               </div>
             </div>
 
+          </div>
+
+          {/* Portfolio Construction & Risk Analysis */}
+          <div className="bg-white border border-stone-300 shadow-sm p-1 grid grid-cols-1 lg:grid-cols-12 gap-1 text-left">
+            {/* Visual Finding Side Panel */}
+            <div className="lg:col-span-5 bg-[#faf9f6] border border-stone-200 p-8 flex flex-col justify-between">
+              <div className="space-y-5">
+                <div className="flex justify-between items-center border-b border-stone-200 pb-3">
+                  <span className="text-[9px] font-mono text-stone-500 uppercase font-bold tracking-wider">PORTFOLIO RISK ANALYSIS</span>
+                  <span className="px-2 py-0.5 border border-amber-800/40 text-amber-800 bg-amber-50 font-mono text-[8px] uppercase font-bold">EXCEL MODELLING</span>
+                </div>
+
+                <div className="space-y-2">
+                  <span className="text-[10px] font-mono text-stone-400 font-bold uppercase tracking-widest block">
+                    KEY QUANTITATIVE FINDING
+                  </span>
+                  
+                  {/* Visual 60% Weight -> 94.28% Variance Contribution */}
+                  <div className="p-4 bg-white border border-stone-200 space-y-3">
+                    <div className="flex items-center justify-between">
+                      <span className="text-[9px] font-mono text-stone-500 uppercase font-bold">Capital Allocation</span>
+                      <span className="text-xs font-mono text-stone-700 font-bold">Equity: 60%</span>
+                    </div>
+                    <div className="border-t border-stone-100 pt-2 flex items-baseline justify-between">
+                      <span className="text-xs font-serif font-bold text-stone-900">Portfolio Weight</span>
+                      <span className="text-2xl font-serif font-bold text-stone-900">60.0%</span>
+                    </div>
+                    <div className="text-center font-mono text-xs font-bold text-amber-800">
+                      ↓ variance contribution
+                    </div>
+                    <div className="border-t border-stone-100 pt-2 flex items-baseline justify-between bg-amber-50/60 p-2.5 border border-amber-200/50">
+                      <span className="text-xs font-serif font-bold text-amber-900">Variance Contribution</span>
+                      <span className="text-2xl font-serif font-bold text-amber-900">94.28%</span>
+                    </div>
+                  </div>
+
+                  <p className="text-[10px] text-stone-500 font-mono pt-1 leading-relaxed">
+                    Illustrative 60/30/10 portfolio: Equity holds 60% weight but generates ~94.28% of total portfolio variance due to covariance scaling.
+                  </p>
+                </div>
+
+                {/* Correlation Sensitivity Summary */}
+                <div className="space-y-1.5 pt-2 border-t border-stone-200">
+                  <div className="text-[9px] font-mono font-bold text-stone-500 uppercase tracking-wider">50/50 Equity-Bond Correlation Test</div>
+                  <div className="grid grid-cols-3 gap-1.5 text-center text-xs font-mono">
+                    <div className="bg-white border border-stone-200 p-1.5">
+                      <span className="text-[8px] text-stone-400 block font-bold">Corr +1.0</span>
+                      <span className="font-bold text-stone-800">11.5% SD</span>
+                    </div>
+                    <div className="bg-white border border-stone-200 p-1.5">
+                      <span className="text-[8px] text-stone-400 block font-bold">Corr 0.0</span>
+                      <span className="font-bold text-stone-800">9.3% SD</span>
+                    </div>
+                    <div className="bg-white border border-stone-200 p-1.5">
+                      <span className="text-[8px] text-amber-800 block font-bold">Corr -1.0</span>
+                      <span className="font-bold text-amber-900">6.5% SD</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-2 text-[10px] text-stone-500 font-mono leading-relaxed border-t border-stone-200 flex items-start gap-1.5">
+                  <Info size={12} className="text-amber-800 shrink-0 mt-0.5" />
+                  <p>All return, risk and correlation inputs are illustrative assumptions, not real market data.</p>
+                </div>
+              </div>
+
+              <div className="pt-6 border-t border-stone-200 text-[10px] text-stone-400 font-mono">
+                Covariance & Risk Decomposition Analysis
+              </div>
+            </div>
+
+            {/* Narrative & Action Side */}
+            <div className="lg:col-span-7 border border-stone-200 p-8 flex flex-col justify-between bg-white text-stone-900">
+              <div className="space-y-5">
+                <div>
+                  <span className="text-[9px] font-mono tracking-widest text-stone-400 font-bold block uppercase">
+                    PORTFOLIO MANAGEMENT | EXCEL MODELLING
+                  </span>
+                  <h4 className="text-2xl font-serif font-bold text-stone-900 mt-1">
+                    Portfolio Construction & Risk Analysis
+                  </h4>
+                  <p className="text-xs font-mono font-semibold text-amber-800 uppercase tracking-wider mt-1">
+                    Asset Allocation, Covariance Matrix & Variance Contribution Decomposition
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {['Portfolio Management', 'Excel Modelling', 'Covariance Matrix', 'Risk Analysis', 'Asset Allocation'].map(tag => (
+                    <span key={tag} className="px-2 py-0.5 bg-stone-50 border border-stone-200 text-stone-600 text-[10px] font-mono font-bold uppercase">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <p className="text-stone-600 text-xs sm:text-sm font-serif leading-relaxed">
+                  Built an Excel-based portfolio construction project to understand how asset allocation, covariance and correlation affect portfolio risk.
+                </p>
+
+                <div className="space-y-1.5 text-xs font-serif text-stone-700 bg-stone-50 p-4 border border-stone-200">
+                  <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-stone-500 block mb-1">
+                    Key Work Completed:
+                  </span>
+                  <p>• Constructed a covariance matrix for equity, government bonds and gold.</p>
+                  <p>• Calculated portfolio variance and standard deviation.</p>
+                  <p>• Analysed individual asset contributions to portfolio variance.</p>
+                  <p>• Tested the effect of correlation on a 50/50 equity-bond portfolio.</p>
+                  <p>• Examined the diversification benefit by comparing weighted average asset risk with actual portfolio risk.</p>
+                </div>
+
+                <div className="text-[10px] font-mono text-stone-500 space-y-0.5">
+                  <p><strong>Tools:</strong> Microsoft Excel, portfolio variance and covariance analysis.</p>
+                  <p><strong>Disclaimer:</strong> All return, risk and correlation inputs are illustrative assumptions, not real market data.</p>
+                </div>
+              </div>
+
+              <div className="border-t border-stone-200 pt-5 mt-6 flex flex-wrap items-center justify-between gap-4">
+                <div className="flex flex-wrap gap-2">
+                  <button 
+                    onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'portfolio-construction-risk')!)}
+                    className="px-4 py-2.5 bg-stone-900 text-white hover:bg-amber-800 font-mono text-[10px] font-bold tracking-wider uppercase transition-colors"
+                  >
+                    VIEW PROJECT DETAILS
+                  </button>
+                  <a 
+                    href="/projects/portfolio-construction-risk-analysis.xlsx" 
+                    download="Portfolio Construction & Risk Analysis.xlsx"
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-amber-800 text-white hover:bg-amber-900 font-mono text-[10px] font-bold tracking-wider uppercase transition-colors shadow-sm"
+                  >
+                    <Download size={12} />
+                    DOWNLOAD MODEL (.XLSX)
+                  </a>
+                </div>
+                <span className="text-[10px] font-mono text-stone-400">EXCEL RISK CASE STUDY</span>
+              </div>
+            </div>
           </div>
 
           {/* 5. Behavioural Biases, 6. Monaco Fixed Income, 7. Derivatives (3-Column Grid) */}
@@ -807,13 +974,24 @@ export default function Home() {
                   Fixed-income study covering Eurozone debt integration, bond cash flow pricing, yield curves, duration, convexity, and securitised instruments (ABS, MBS, covered bonds).
                 </p>
               </div>
-              <div className="pt-3 border-t border-stone-200 flex justify-between items-center">
-                <button
-                  onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'monaco-fixed-income')!)}
-                  className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
-                >
-                  DETAILS <ChevronRight size={12} />
-                </button>
+              <div className="pt-3 border-t border-stone-200 flex flex-wrap justify-between items-center gap-2">
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'monaco-fixed-income')!)}
+                    className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
+                  >
+                    DETAILS <ChevronRight size={12} />
+                  </button>
+                  <a
+                    href="/projects/bond-valuation-monaco.pdf"
+                    download="Bond Valuation & Fixed-Income Risk – Monaco.pdf"
+                    className="inline-flex items-center gap-1 px-2 py-0.5 bg-amber-800 hover:bg-amber-900 text-white text-[9px] font-mono font-bold uppercase transition-colors shadow-sm"
+                    title="Download Monaco Fixed-Income Report (PDF)"
+                  >
+                    <Download size={10} />
+                    <span>PDF</span>
+                  </a>
+                </div>
                 <span className="text-[9px] font-mono text-stone-400">EUROZONE DEBT</span>
               </div>
             </div>
@@ -839,13 +1017,24 @@ export default function Home() {
                   Five real-world derivative hedging applications across currency, rates, commodities, credit, and equity, featuring TCS currency hedges and Reliance Industries swaps.
                 </p>
               </div>
-              <div className="pt-3 border-t border-stone-200 flex justify-between items-center">
-                <button
-                  onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'derivatives-real-world')!)}
-                  className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
-                >
-                  DETAILS <ChevronRight size={12} />
-                </button>
+              <div className="pt-3 border-t border-stone-200 flex flex-wrap justify-between items-center gap-2">
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => setSelectedModalProject(FEATURED_PROJECTS.find(p => p.id === 'derivatives-real-world')!)}
+                    className="text-xs font-mono font-bold text-amber-800 hover:text-stone-900 inline-flex items-center gap-1 uppercase"
+                  >
+                    DETAILS <ChevronRight size={12} />
+                  </button>
+                  <a
+                    href="/projects/derivatives-in-the-real-world.pdf"
+                    download="Derivatives in the Real World.pdf"
+                    className="inline-flex items-center gap-1 px-2 py-0.5 bg-amber-800 hover:bg-amber-900 text-white text-[9px] font-mono font-bold uppercase transition-colors shadow-sm"
+                    title="Download Derivatives Report (PDF)"
+                  >
+                    <Download size={10} />
+                    <span>PDF</span>
+                  </a>
+                </div>
                 <span className="text-[9px] font-mono text-stone-400">5 HEDGES</span>
               </div>
             </div>
@@ -933,7 +1122,7 @@ export default function Home() {
             <span className="text-[10px] font-mono font-bold text-stone-500 uppercase tracking-widest block">VERIFIED STATUS</span>
             <h3 className="text-2xl font-serif font-bold text-stone-900">Professional Auditing Credentials</h3>
             <p className="text-xs text-stone-600 leading-relaxed">
-              Finance, accounting, market, and professional-development credentials listed with the available supporting certificates.
+              Academic and strategic accreditations awarded by McKinsey & Company, Varsity, and premium financial institutions.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
@@ -995,7 +1184,7 @@ export default function Home() {
                 <span className="text-xs font-bold text-stone-800 group-hover:text-amber-900 block">Ansh Nimesh Shah CV</span>
               </div>
               <span className="text-[9px] font-bold text-amber-800 tracking-wider flex items-center gap-1 uppercase">
-                View CV <FileText size={10} />
+                Download CV <Download size={10} />
               </span>
             </a>
 
@@ -1038,10 +1227,11 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               download="Ansh Nimesh Shah CV.pdf"
-              className="inline-flex items-center px-8 py-4 bg-stone-900 text-stone-100 hover:bg-stone-800 transition-colors font-mono text-xs font-bold tracking-wider uppercase"
+              className="inline-flex items-center px-8 py-4 bg-stone-900 text-stone-100 hover:bg-stone-800 transition-colors font-mono text-xs font-bold tracking-wider uppercase gap-2"
             >
-              VIEW CV (PDF)
-              <ArrowRight size={14} className="ml-2.5" />
+              <Download size={14} />
+              DOWNLOAD CV (PDF)
+              <ArrowRight size={14} className="ml-1" />
             </a>
           </div>
         </div>

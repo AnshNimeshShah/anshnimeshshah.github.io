@@ -1,21 +1,28 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Trophy, Award, Calendar } from 'lucide-react';
+import { Trophy, Award, GraduationCap, Calendar } from 'lucide-react';
 
 const achievements = [
   {
     title: '2nd Runner Up – Jain University Entrepreneurship Week',
     category: 'Competitive Strategy',
     date: '2025',
-    description: 'Recognized for entrepreneurial pitching and business strategy at the annual university-wide competition.',
+    description: 'Awarded second runner-up distinction for innovative business idea evaluation, financial feasibility analysis, and pitch deck presentation during the annual university-wide entrepreneurship competition.',
     icon: <Trophy size={14} className="text-amber-800" />
   },
   {
     title: 'Business Development Team – SAMARTHYA 2026 (SCAPS)',
     category: 'Institutional Leadership',
     date: '2025 – Present',
-    description: 'Conducted outreach to 100+ companies and supported on-spot registration and floor coordination for SAMARTHYA 2026 – Placement & Internship Forum.',
+    description: 'Sourced corporate leads and coordinated on-site operations for the university placement forum, collaborating with 60+ participating organizations and ~1,000 student participants.',
     icon: <Award size={14} className="text-amber-800" />
+  },
+  {
+    title: 'Academic Standing & Strategic Finance Specialization',
+    category: 'Academic Portfolio',
+    date: '2023 – Present',
+    description: 'Recognized for consistent academic performance across advanced financial accounting, corporate valuation, financial statement analysis, and portfolio management modules at Jain (Deemed-to-be University).',
+    icon: <GraduationCap size={14} className="text-amber-800" />
   }
 ];
 
@@ -32,7 +39,7 @@ export default function Achievements() {
             Professional Achievements
           </h1>
           <p className="text-stone-600 text-sm font-serif italic">
-            Verified leadership experience and university competition achievements.
+            Academic distinctions, leadership appointments, and case competition achievements.
           </p>
         </header>
 

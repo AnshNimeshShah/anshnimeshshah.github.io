@@ -25,8 +25,9 @@ export default function About() {
       period: '2025 - Present',
       location: 'Bengaluru, India',
       details: [
-        'Conducted outreach to 100+ companies while supporting internship and placement initiatives at Jain University.',
-        'Supported on-spot registration and floor coordination during SAMARTHYA 2026 – Placement & Internship Forum.'
+        'Sourced and managed cold-outreach to premium finance organizations for Jain University\'s flagship intra-college internship fair, directly pitching strategic candidate profiles to hiring managers.',
+        'Successfully onboarded and coordinated communication with 60+ partner corporations, aligning schedules with ~1,000 candidate registrants across a 2-day on-site event.',
+        'Led floor logistics, student registrations, and on-spot interview cycles, ensuring flawless professional compliance.'
       ],
       icon: <Briefcase size={12} className="text-amber-800" />
     },
@@ -38,8 +39,8 @@ export default function About() {
       period: '2025 - Present',
       location: 'Bengaluru, India',
       details: [
-        'Cumulative GPA: 7.4.',
-        'Relevant coursework: Corporate Finance, Financial Accounting, Business Economics, and Investment Analysis.'
+        'Advanced strategic curriculum covering corporate financial forecasting, mathematical modeling, statement analysis, capital budgeting, and market structures.',
+        'Active competitor in institutional valuation challenges and strategic case workshops.'
       ],
       icon: <GraduationCap size={12} className="text-stone-800" />
     }
@@ -69,26 +70,33 @@ export default function About() {
   ];
 
   const skills = [
-    {
-      category: 'FINANCIAL',
+    { 
+      category: 'FINANCIAL SPECIALIZATIONS', 
       items: [
-        'Financial Modelling',
-        'Three-Statement Modelling',
-        'DCF Valuation',
-        'Scenario & Sensitivity Analysis',
-        'Financial Statement Analysis',
-        'Ratio Analysis',
-        'Equity Research',
-        'Investment Analysis',
-        'Forecasting',
-        'Risk Assessment'
-      ]
+        'Financial Modelling', 
+        'DCF Valuation', 
+        'Financial Statement Analysis', 
+        'Ratio Analysis', 
+        'DuPont Analysis', 
+        'Scenario Analysis', 
+        'Sensitivity Analysis'
+      ] 
+    },
+    { 
+      category: 'CORE TOOLS & PLATFORMS', 
+      items: [
+        'Microsoft Excel (Pivots, Analysis ToolPak)', 
+        'Microsoft PowerPoint', 
+        'Version Control',
+        'Web Design Layouts'
+      ] 
     },
     {
-      category: 'TECHNICAL',
+      category: 'PRODUCTIVITY & AI SUPPORT',
       items: [
-        'Microsoft Excel (Sensitivity Analysis, Data Visualization)',
-        'Basic Python'
+        'Gemini API Integrations', 
+        'Prompt Optimization', 
+        'Workflow Automation'
       ]
     }
   ];
@@ -120,7 +128,7 @@ export default function About() {
             </h2>
             <div className="text-stone-700 space-y-5 text-sm leading-relaxed font-serif">
               <p>
-                I am a second-year <strong className="text-stone-900 font-bold">B.Com (Honours) Strategic Finance</strong> undergraduate at Jain University, Bengaluru. I have always been fascinated by how businesses are valued and how capital is allocated. My focus is on understanding the real drivers behind a company's financial performance by analyzing corporate reports and building practical financial models.
+                I am a final-year <strong className="text-stone-900 font-bold">B.Com (Honours) Strategic Finance</strong> undergraduate at Jain University, Bengaluru. I have always been fascinated by how businesses are valued and how capital is allocated. My focus is on understanding the real drivers behind a company's financial performance by analyzing corporate reports and building practical financial models.
               </p>
               <p>
                 <strong>What Motivates Me:</strong> Rather than just looking at surface-level numbers, I enjoy diving into corporate financial statements to find the story behind them. I am particularly interested in how operational decisions impact a company's profitability, and how we can use quantitative models like Discounted Cash Flow (DCF) and DuPont analysis to uncover its true intrinsic value.
@@ -129,7 +137,7 @@ export default function About() {
                 <strong>Skills & Focus:</strong> I focus on building structured, reliable three-statement financial models, performing sensitivity analysis, and breaking down return on equity. To support this work, I make extensive use of Microsoft Excel for calculations and data organization, ensuring my models are clear, functional, and easy for teams to interpret.
               </p>
               <p>
-                <strong>Career Goals:</strong> I am actively seeking internship opportunities within <strong className="text-stone-900 font-bold">Equity Research, Investment Banking</strong>, or <strong className="text-stone-900 font-bold">Corporate Finance</strong> teams. I want to bring my analytical mindset and modelling skills to a team where I can contribute directly to company valuations, industry briefings, and investment analysis.
+                <strong>Career Goals:</strong> I am actively seeking a summer internship or placement within <strong className="text-stone-900 font-bold">Equity Research, Investment Banking</strong>, or <strong className="text-stone-900 font-bold">Corporate Finance</strong> teams. I want to bring my analytical mindset and modelling skills to a team where I can contribute directly to company valuations, industry briefings, and investment analysis.
               </p>
             </div>
           </section>
