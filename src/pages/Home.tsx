@@ -11,7 +11,6 @@ import {
   PieChart as PieIcon, 
   Award, 
   GraduationCap, 
-  Briefcase, 
   BookOpen, 
   Percent, 
   ArrowUpRight,
@@ -89,8 +88,6 @@ export default function Home() {
               INVESTMENT ANALYSIS:
             </span>
             <span>JAIN UNIVERSITY HONOURS PROJECT</span>
-            <span className="text-stone-700">|</span>
-            <span>ACTIVE INTERNSHIP CANDIDATE</span>
           </div>
           <div className="flex items-center gap-6 text-[9px] text-stone-400">
             <span>BENGALURU, INDIA</span>
@@ -102,11 +99,6 @@ export default function Home() {
       {/* Hero Section */}
       <section className="section-padding relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-16 items-center pt-12 md:pt-20">
         <div className="lg:col-span-7 space-y-6 text-left relative z-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-amber-50 border border-amber-200/60 rounded-sm text-amber-800 text-[11px] font-mono font-bold tracking-wider uppercase">
-            <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-            SEEKING FINANCE INTERNSHIP
-          </div>
-
           <div className="space-y-2">
             <h1 className="text-5xl sm:text-6xl md:text-7xl font-serif font-bold text-stone-900 tracking-tight leading-none">
               ANSH NIMESH SHAH
@@ -125,7 +117,7 @@ export default function Home() {
           </div>
 
           <p className="text-base text-stone-700 leading-relaxed max-w-2xl font-serif">
-            Ambitious strategic finance student and CFA Aspirant. Specializing in integrated three-statement corporate forecasting, multi-scenario discounted cash flow (DCF) sensitivity models, and DuPont profitability deconstruction.
+            Ambitious strategic finance student specializing in integrated three-statement corporate forecasting, multi-scenario discounted cash flow (DCF) sensitivity models, and DuPont profitability deconstruction.
           </p>
 
           <div className="flex flex-wrap gap-3 pt-3">
@@ -360,7 +352,7 @@ export default function Home() {
       {/* Credibility Section / Institutional Credentials Strip */}
       <section className="bg-white border-y border-stone-200/80 py-8 px-6 md:px-12 relative z-10">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6 divide-y-0 md:divide-x divide-stone-200 text-left">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 divide-y-0 md:divide-x divide-stone-200 text-left">
             
             {/* Item 1 */}
             <div className="flex items-center gap-4.5 p-2 md:px-6">
@@ -371,18 +363,6 @@ export default function Home() {
                 <p className="text-[10px] font-mono font-bold text-stone-400 tracking-wider uppercase leading-tight">ACADEMICS</p>
                 <h4 className="text-xs font-serif font-bold text-stone-900 leading-snug mt-0.5">BCom (Hons)</h4>
                 <p className="text-[10px] text-stone-500 font-sans">Strategic Finance</p>
-              </div>
-            </div>
-
-            {/* Item 2 */}
-            <div className="flex items-center gap-4.5 p-2 md:px-6">
-              <div className="w-10 h-10 bg-amber-50 border border-amber-200/50 flex items-center justify-center shrink-0">
-                <Award size={18} className="text-amber-800" />
-              </div>
-              <div>
-                <p className="text-[10px] font-mono font-bold text-stone-400 tracking-wider uppercase leading-tight">GLOBAL PROSPECT</p>
-                <h4 className="text-xs font-serif font-bold text-stone-900 leading-snug mt-0.5">CFA Level I Aspirant</h4>
-                <p className="text-[10px] text-stone-500 font-sans">May 2027</p>
               </div>
             </div>
 
@@ -406,18 +386,6 @@ export default function Home() {
                 <p className="text-[10px] font-mono font-bold text-stone-400 tracking-wider uppercase leading-tight">FINANCIAL ANALYTICS</p>
                 <h4 className="text-xs font-serif font-bold text-stone-900 leading-snug mt-0.5">Finance Projects</h4>
                 <p className="text-[10px] text-stone-500 font-sans">8+ Case Studies</p>
-              </div>
-            </div>
-
-            {/* Item 5 */}
-            <div className="flex items-center gap-4.5 p-2 md:px-6">
-              <div className="w-10 h-10 bg-emerald-50 border border-emerald-100 flex items-center justify-center shrink-0">
-                <Briefcase size={18} className="text-emerald-800" />
-              </div>
-              <div>
-                <p className="text-[10px] font-mono font-bold text-emerald-800 tracking-wider uppercase leading-tight">AVAILABILITY</p>
-                <h4 className="text-xs font-serif font-bold text-stone-900 leading-snug mt-0.5">Open to Internships</h4>
-                <p className="text-[10px] text-stone-500 font-sans">Seeking Placement</p>
               </div>
             </div>
 
@@ -465,7 +433,7 @@ export default function Home() {
                 Featured Projects & Case Studies
               </h3>
               <p className="text-stone-600 text-xs sm:text-sm font-serif italic">
-                Analytical models, equity valuations, and macroeconomic research structured for institutional recruitment review.
+                Analytical models, equity valuations, and macroeconomic research structured for analytical and institutional review.
               </p>
             </div>
             <Link 
@@ -1152,20 +1120,20 @@ export default function Home() {
       </section>
 
 
-      {/* Recruiter Contact Section */}
+      {/* Contact Section */}
       <section id="contact-section" className="bg-white py-24 px-6 md:px-12 relative z-10 scroll-mt-20 border-t border-stone-200">
         <div className="max-w-6xl mx-auto text-center space-y-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-stone-100 border border-stone-200 rounded-sm text-stone-800 text-[10px] font-mono font-bold tracking-wider uppercase">
             <Mail size={11} className="text-amber-800" />
-            RECRUITER PORTAL
+            GET IN TOUCH
           </div>
           
           <h3 className="text-3xl md:text-4xl font-serif font-bold text-stone-900 tracking-tight animate-fade-in">
-            Open to Finance Internship Opportunities
+            Connect & Collaborate
           </h3>
           
           <p className="text-stone-600 text-sm sm:text-base font-serif max-w-3xl mx-auto leading-relaxed italic">
-            "I am actively seeking a summer internship or placement within Equity Research, Investment Banking, or Corporate Finance teams. Let's connect to discuss how my financial modelling skills and analytical mindset can support your team."
+            "Focused on Equity Research, Investment Banking, and Corporate Finance. Feel free to reach out to discuss financial models, valuation work, or research collaborations."
           </p>
 
           <div className="h-px bg-stone-200 w-32 mx-auto"></div>

@@ -137,7 +137,7 @@ export default function About() {
                 <strong>Skills & Focus:</strong> I focus on building structured, reliable three-statement financial models, performing sensitivity analysis, and breaking down return on equity. To support this work, I make extensive use of Microsoft Excel for calculations and data organization, ensuring my models are clear, functional, and easy for teams to interpret.
               </p>
               <p>
-                <strong>Career Goals:</strong> I am actively seeking a summer internship or placement within <strong className="text-stone-900 font-bold">Equity Research, Investment Banking</strong>, or <strong className="text-stone-900 font-bold">Corporate Finance</strong> teams. I want to bring my analytical mindset and modelling skills to a team where I can contribute directly to company valuations, industry briefings, and investment analysis.
+                <strong>Focus Areas:</strong> My core focus lies in <strong className="text-stone-900 font-bold">Equity Research, Investment Banking</strong>, and <strong className="text-stone-900 font-bold">Corporate Finance</strong>, applying structured financial modelling and analytical frameworks to company valuations, industry briefings, and investment analysis.
               </p>
             </div>
           </section>

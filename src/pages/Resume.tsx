@@ -93,7 +93,7 @@ export default function Resume() {
           <section className="mb-6">
             <h2 className="text-xs font-mono font-bold text-stone-900 uppercase tracking-widest border-b border-stone-300 pb-1 mb-3">Professional Summary</h2>
             <p className="text-xs text-stone-700 font-serif leading-relaxed leading-6">
-              B.Com (Honours) in Strategic Finance student at Jain (Deemed-to-be University), Bengaluru, with strong foundations in financial modelling, equity research, valuation, and financial statement analysis. Skilled in building integrated three-statement DCF models, DuPont decomposition, and peer benchmarking models using Advanced Excel. Creator of Meredian, an AI-assisted fundamental equity research and valuation workspace. Seeking placement and internship opportunities in Equity Research, Investment Banking, Corporate Finance, and Financial Analysis.
+              B.Com (Honours) in Strategic Finance student at Jain (Deemed-to-be University), Bengaluru, with strong foundations in financial modelling, equity research, valuation, and financial statement analysis. Skilled in building integrated three-statement DCF models, DuPont decomposition, and peer benchmarking models using Advanced Excel. Creator of Meredian, an AI-assisted fundamental equity research and valuation workspace. Focused on Equity Research, Investment Banking, Corporate Finance, and Financial Analysis.
             </p>
           </section>
 

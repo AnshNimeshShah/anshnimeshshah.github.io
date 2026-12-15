@@ -264,32 +264,32 @@ export const FEATURED_PROJECTS: ProjectDetail[] = [
 export const ADDITIONAL_ACADEMIC_PROJECTS: ProjectDetail[] = [
   {
     id: 'karvy-ethics',
-    title: 'Karvy Stock Broking Scandal – CFA Ethics Analysis',
+    title: 'Karvy Stock Broking Scandal – Ethics & Governance Analysis',
     subtitle: 'Fiduciary Duty, Client Asset Custody & Regulatory Enforcement',
     category: 'Ethics & Governance',
     label: 'Academic Group Project',
-    shortDescription: 'Analysed SEBI findings on client-security misuse and mapped the case to CFA Standards III(A), I(A), I(D), IV(C), and VI(A).',
+    shortDescription: 'Analysed SEBI findings on client-security misuse, fiduciary breaches, custodial controls, and supervisory governance failures.',
     tags: ['Ethics', 'Risk Management', 'Corporate Governance'],
-    downloadUrl: '/projects/karvy-stock-broking-cfa-ethics.pdf',
-    downloadFileName: 'Karvy Stock Broking Scandal – CFA Ethics Analysis.pdf',
+    downloadUrl: '/projects/karvy-stock-broking-ethics-analysis.pdf',
+    downloadFileName: 'Karvy Stock Broking Scandal – Ethics Analysis.pdf',
     fileType: 'pdf',
-    pdfUrl: '/projects/karvy-stock-broking-cfa-ethics.pdf',
+    pdfUrl: '/projects/karvy-stock-broking-ethics-analysis.pdf',
     featured: false,
     problemObjective: 'Investigating regulatory lapses and unethical custodian practices in the Indian equity brokerage ecosystem following the Karvy Stock Broking insolvency.',
-    whatIAnalysedBuilt: 'Co-analysed official SEBI regulatory orders regarding the illicit pledging and misuse of client securities. Used the CFA Institute Code of Ethics and Standards of Professional Conduct strictly as an ethical benchmark to examine fiduciary failures, focusing on Standards III(A) Loyalty, Prudence & Care, I(A) Knowledge of the Law, I(D) Misconduct, IV(C) Responsibilities of Supervisors, and VI(A) Disclosure of Conflicts.',
-    methodsTools: 'SEBI Investigation Orders Review, CFA Institute Standards of Professional Conduct Mapping, Corporate Governance Evaluation.',
+    whatIAnalysedBuilt: 'Co-analysed official SEBI regulatory orders regarding the illicit pledging and misuse of client securities. Evaluated fiduciary and professional conduct failures across loyalty, prudence and care, regulatory compliance, misconduct, supervisory responsibilities, and conflict-of-interest disclosure.',
+    methodsTools: 'SEBI Investigation Orders Review, Fiduciary & Professional Conduct Benchmarking, Corporate Governance Evaluation.',
     keyTakeaway: 'Custodial integrity and clear separation of client funds from proprietary capital are foundational to financial system solvency; supervisory breakdowns critically erode capital market trust.',
     evidenceFilesLinks: [
       {
-        label: 'Download CFA Ethics Case Report (PDF)',
+        label: 'Download Ethics & Governance Case Report (PDF)',
         type: 'pdf',
-        url: '/projects/karvy-stock-broking-cfa-ethics.pdf',
-        filename: 'Karvy Stock Broking Scandal – CFA Ethics Analysis.pdf'
+        url: '/projects/karvy-stock-broking-ethics-analysis.pdf',
+        filename: 'Karvy Stock Broking Scandal – Ethics Analysis.pdf'
       }
     ],
     metrics: [
       { label: 'REGULATORY SOURCE', value: 'SEBI Enforcement Orders' },
-      { label: 'ETHICAL BENCHMARK', value: 'CFA Standards III(A), I(A), I(D), IV(C), VI(A)' }
+      { label: 'GOVERNANCE FOCUS', value: 'Fiduciary Duty, Custody & Supervision' }
     ]
   },
   {
